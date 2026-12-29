@@ -7,6 +7,13 @@ release notes.
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-29
+
+### Fixed
+
+- Correct fuzz smoke command and pin nightly toolchain
+- Bump ab_glyph so the Linux GUI build compiles
+
 ## [0.3.0] - 2026-08-06
 
 ### Added
