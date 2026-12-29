@@ -3,6 +3,11 @@ version = 2
 ignore = [
     "RUSTSEC-2024-0436", # paste is a transitive Apple/Metal build dependency.
     "RUSTSEC-2026-0192", # ttf-parser is a transitive iced font dependency.
+    # zbus 5 companions. ashpd 0.11 and mundy 0.2 still require zbus 5.
+    # The replacement is zbus 6, which those crates do not allow.
+    "RUSTSEC-2026-0370", # zvariant
+    "RUSTSEC-2026-0371", # zbus_names
+    "RUSTSEC-2026-0372", # zvariant_derive
 ]
 
 [bans]
